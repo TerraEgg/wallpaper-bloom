@@ -2,3 +2,4 @@
 - Customisable, there should be multiple themes aswell as primary and secondary colours that are able to be changed.
 - Use the following stack for development: Three.js + Typescript. This will allow me to create 3D graphics and animations with lighting and shaders.
 - Initially built for Linux (Hyprland), with more support being added later on.
+- Build something similar to this https://github.com/R0rt1z2/Froggy it should be reactive to weather and time in the users local area.
