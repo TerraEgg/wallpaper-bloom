@@ -1,0 +1,4 @@
+- Interactive, meaning the users can move around elements with their mouse or trigger certain things with their keyboard.
+- Customisable, there should be multiple themes aswell as primary and secondary colours that are able to be changed.
+- Use the following stack for development: Three.js + Typescript. This will allow me to create 3D graphics and animations with lighting and shaders.
+- Initially built for Linux (Hyprland), with more support being added later on.
