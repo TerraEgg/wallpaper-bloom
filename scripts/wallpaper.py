@@ -44,7 +44,7 @@ def main() -> None:
     settings = webview.get_settings()
     settings.set_enable_webgl(True)
 
-    rgba = Gdk.RGBA() # stop white flash, change when colour varies
+    rgba = Gdk.RGBA()
     rgba.parse("#0f111a")
     webview.set_background_color(rgba)
 

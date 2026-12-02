@@ -6,7 +6,54 @@
     <title>Bloom Wallpaper</title>
   </head>
   <body>
-    <div id="app"></div>
+    <div id="app">
+      <canvas id="scene"></canvas>
+
+      <div id="hud" class="hud hidden">
+        <div class="hud-main">
+          <span id="hud-temp" class="hud-temp">--°</span>
+          <div class="hud-meta">
+            <div id="hud-location" class="hud-location">--</div>
+            <div id="hud-desc" class="hud-desc">--</div>
+          </div>
+        </div>
+        <div class="hud-footer">
+          <span id="hud-time" class="hud-time">--:--</span>
+          <button id="change-location-btn" class="hud-btn" type="button">Change location</button>
+        </div>
+      </div>
+
+      <div id="onboarding" class="modal-backdrop hidden">
+        <div class="modal-card">
+          <button id="close-modal-btn" class="modal-close hidden" type="button" aria-label="Close">
+            ×
+          </button>
+          <div class="rabbit-guide-row">
+            <canvas id="guide-rabbit" width="96" height="96"></canvas>
+            <div id="guide-speech" class="speech-bubble">
+              Hi! I'm Pip. Where are we checking the sky today?
+            </div>
+          </div>
+
+          <div class="input-group">
+            <label for="location-input" class="input-label">Location</label>
+            <input
+              id="location-input"
+              type="text"
+              placeholder="Detecting location or type a city..."
+              autocomplete="off"
+            />
+            <ul id="suggestions" class="suggestions hidden"></ul>
+          </div>
+
+          <div class="modal-actions">
+            <button id="confirm-btn" class="primary-btn" type="button" disabled>
+              Confirm
+            </button>
+          </div>
+        </div>
+      </div>
+    </div>
     <script type="module" src="/src/main.ts"></script>
   </body>
 </html>
